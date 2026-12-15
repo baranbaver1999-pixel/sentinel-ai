@@ -1,0 +1,18 @@
+,0
+Bwd Packet Length Mean,0.2705988
+Average Packet Size,0.16210768
+Total Length of Bwd Packets,0.13190778
+Packet Length Mean,0.09840679
+Total Length of Fwd Packets,0.06704909
+Fwd Packet Length Mean,0.06394256
+PSH Flag Count,0.058804996
+Total Backward Packets,0.03848008
+FIN Flag Count,0.026450975
+SYN Flag Count,0.02403264
+Total Fwd Packets,0.022221873
+Flow Bytes/s,0.012908853
+Destination Port,0.010274803
+Flow Packets/s,0.0064704637
+ACK Flag Count,0.0053028287
+Flow Duration,0.001039756
+RST Flag Count,0.0

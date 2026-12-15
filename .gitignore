@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Veri seti ve çalışma zamanı dosyaları
+ml-model/MachineLearningCVE/
+MachineLearningCVE/
+ml-model/outputs/
+*.db
+
+# Android / IDE
+.idea/
+.gradle/
+build/
+local.properties
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
